@@ -22,7 +22,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 aho-corasick = "0.7.18"
-chrono = "0.4.19"
+chrono = "0.4.20"
 crossbeam = "0.8.1"
 crossbeam-utils = "0.8.10"
 parking_lot = "0.12.1"
